@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: c5a63e562ea8c7f2d0bc5039f9c607c0cef851f7
   kisisel_motoru:
     git:
       url: https://github.com/taktemurr-ops/kisisel-motoru
-      ref: 19d4925c85b7465a74595ef1f384649b9cae917b
+      ref: c28a97d87770c774b687bd2924667502cb992b3b
 
 dev_dependencies:
   flutter_test:
